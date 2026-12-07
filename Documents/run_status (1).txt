@@ -1,0 +1,4 @@
+Flow: network-latency-mlops-local
+Execution mode: local temporary Prefect server
+Status: Completed
+Completed tasks: generate_task, validate_task, train_task, evaluate_task, register_task

@@ -1,0 +1,30 @@
+{
+  "selected_model": {
+    "macro_f1": 0.8209718670076727,
+    "macro_precision": 0.8202111827652185,
+    "macro_recall": 0.8218534083624189,
+    "accuracy": 0.825,
+    "algorithm": "logistic_regression",
+    "feature_combination": "raw",
+    "dataset_versions": "v1+v2",
+    "run_id": "ca1edaef3bd04dee9298b1019d8588e9",
+    "params": "{}"
+  },
+  "validation_macro_f1": 0.8209718670076727,
+  "dataset_versions": [
+    "v1",
+    "v2"
+  ],
+  "random_state": 21,
+  "feature_columns": [
+    "concurrent_sessions",
+    "uplink_utilization",
+    "available_capacity",
+    "packet_loss",
+    "background_traffic",
+    "access_point_load",
+    "redundancy_available",
+    "exam_session"
+  ],
+  "model_path": "models/best_model.joblib"
+}

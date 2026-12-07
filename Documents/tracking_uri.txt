@@ -1,0 +1,4 @@
+Executed MLflow tracking URI: sqlite:////home/ubuntu/network-latency-mlops/mlflow.db
+Experiment name: network-latency-breach
+Runs logged: 9 validation candidates
+Model artifacts: logged as joblib under each MLflow run's model artifact directory
